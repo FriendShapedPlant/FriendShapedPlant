@@ -6,8 +6,26 @@
   <title>Friend Shaped Updates</title>
   <description>Log of updates for friendshaped.garden!</description>
   <ttl>1000</ttl>
-  <lastBuildDate>Tue, 08 Sep 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
   <link>https://friendshaped.garden</link>
+
+  <item>
+    <title>December 14</title>
+    <description>
+        &lt;ul&gt;
+            &lt;li&gt;New site button! About time!&lt;/li&gt;
+            &lt;li&gt;New coding project dropped! Check out my yt-dlp Bundle!&lt;/li&gt;
+            &lt;li&gt;New art piece!&lt;/li&gt;
+            &lt;li&gt;More website resources!&lt;/li&gt;
+            &lt;li&gt;Fixed up the pixel cliques a bit, plus one new pixel. There was just a couple things that were jank, but it should look a bit more proper and stuff!&lt;/li&gt;
+            &lt;li&gt;Couple more BBW mists added.&lt;/li&gt;
+        &lt;/ul&gt;
+    </description>
+    <link>https://friendshaped.garden/</link>
+    <pubDate>
+      Mon, 14 Dec 2026 12:00:00 +0000
+    </pubDate>
+  </item>
 
   <item>
     <title>November</title>
